@@ -18,6 +18,8 @@ import smartin.miapi.registries.RegistryInventory;
 public class Archery {
     public static final String MOD_ID = "tm_archery";
     public static MenuType<FletchingTableScreenHandler> FLETCHING_TABLE_SCREEN_PROVIDER;
+    public static final Supplier<RegistrarManager> registrar = Suppliers.memoize(() -> RegistrarManager.get(MOD_ID));
+    public static final Registrar<MenuType<?>> MENU_TYPE_REGISTRAR = registrar.get().get(Registries.MENU);
     public static ArcheryConfig CONFIG = new ArcheryConfig();
 
     public static void init() {
