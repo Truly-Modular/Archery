@@ -232,7 +232,7 @@ public class FletchingTableScreenHandler extends AbstractContainerMenu {
             }
             slot.set(result);
             performCraft();
-            preview();
+            //preview();
 
             return original;
         }

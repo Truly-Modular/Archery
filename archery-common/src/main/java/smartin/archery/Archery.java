@@ -1,19 +1,25 @@
 package smartin.archery;
 
+import com.google.common.base.Suppliers;
 import com.redpxnda.nucleus.config.ConfigBuilder;
 import com.redpxnda.nucleus.config.ConfigManager;
 import com.redpxnda.nucleus.config.ConfigType;
 import dev.architectury.platform.Platform;
 import dev.architectury.registry.menu.MenuRegistry;
+import dev.architectury.registry.registries.Registrar;
+import dev.architectury.registry.registries.RegistrarManager;
 import dev.architectury.utils.Env;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.flag.FeatureFlagSet;
 import net.minecraft.world.inventory.MenuType;
 import smartin.archery.screen.FletchingTableScreen;
 import smartin.archery.screen.FletchingTableScreenHandler;
 import smartin.miapi.Miapi;
 import smartin.miapi.registries.RegistryInventory;
+
+import java.util.function.Supplier;
 
 public class Archery {
     public static final String MOD_ID = "tm_archery";
